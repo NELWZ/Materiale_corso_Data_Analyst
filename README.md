@@ -1,2 +1,1 @@
-﻿# Materiale corso Data Analyst
-### qui dentro ci sono tutti appunti delle lezioni con il prof Roman
+Admin granted-automation-manager-permission.py
